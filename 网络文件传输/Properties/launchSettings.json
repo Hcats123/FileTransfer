@@ -1,0 +1,10 @@
+﻿{
+  "profiles": {
+    "网络文件传输 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "网络文件传输 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

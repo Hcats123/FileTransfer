@@ -1,0 +1,2 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller DisplayName="网络文件传输" IsBundle="false" Version="1.0.3.0" DisplayPublisher="15980" SupportedArchitectures="x86" OutputFolder="C:\Users\15980\source\repos\网络文件传输\网络文件传输\AppPackages\" Description="网络文件传输" MinOS="10.0.17763.0" CertificateUri="file:///A:/网络文件传输_1.0.3.0_x86_Test/网络文件传输_1.0.3.0_x86.cer" PackageUri="file:///A:/网络文件传输_1.0.3.0_x86_Test/网络文件传输_1.0.3.0_x86.msix" AppInstallerFile="file:///A:/网络文件传输_x86.appinstaller" LogoPath="C:\Users\15980\source\repos\网络文件传输\网络文件传输\Assets\StoreLogo.png" TileColor="transparent" />
